@@ -4,6 +4,8 @@
 
 ## Understanding the Jamstack Pattern
 
+### Why Jamstack?
+
 ### For Non-Developers
 
 ### For Developers
