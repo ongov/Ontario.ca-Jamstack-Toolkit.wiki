@@ -2,3 +2,4 @@
 Getting Started with the Ontario.ca Jamstack Application Toolkit.md: Tutorial.md
 Tutorial.md: Getting Started with the Ontario.ca Jamstack Application Toolkit.md
 Introduction.md: Home/Introduction.md
+Home/Introduction.md: Introduction.md
