@@ -1,1 +1,2 @@
-<<GlobalTOC()>>
+[[_TOC_]]
+<<Navigation("Related Pages")>>
