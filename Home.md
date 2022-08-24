@@ -1,6 +1,6 @@
-# Ontario.ca Jamstack Application Toolkit - Documentation
+# Ontario.ca Jamstack Application Toolkit
 
-## Welcome and Introduction
+## Introduction
 
 ### Who is This Toolkit For?
 
@@ -17,3 +17,5 @@
 #### For Developers
 
 ## Developer Guide
+
+* [Getting Started with the Ontario.ca Jamstack Application Toolkit](Getting Started with the Ontario.ca Jamstack Application Toolkit)
