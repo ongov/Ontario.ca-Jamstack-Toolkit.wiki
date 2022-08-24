@@ -4,12 +4,7 @@
 * [Introduction](Introduction)
 
 ## Understanding the Jamstack Pattern
-
-### Why Jamstack?
-
-#### For Non-Developers
-
-#### For Developers
+* [Why Jamstack?](Why Jamstack?)
 
 ## Developer Guide
 
