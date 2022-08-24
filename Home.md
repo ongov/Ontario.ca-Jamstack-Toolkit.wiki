@@ -10,8 +10,8 @@
 
 ### Installation
 
-* [Installing on Windows](Installing on Windows)
-* [Installing on Mac](Installing on Mac)
+* [Installing on Windows](Installing%20on%20Windows)
+* [Installing on Mac](Installing%20on%20Mac)
 
 ### Tutorials
 
