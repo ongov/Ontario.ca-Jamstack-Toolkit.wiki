@@ -1,5 +1,5 @@
-# Who is This Toolkit For?
+# Who is this toolkit for?
 
-# Who Creates and Maintains It?
+# Who creates and maintains it?
 
-# Where Has It Been Used?
+# Where has it been used?
