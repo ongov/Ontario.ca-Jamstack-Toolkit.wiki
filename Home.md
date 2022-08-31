@@ -12,7 +12,7 @@
 
 * [Installing on Windows](Usage-Guide:-Installing-on-Windows)
 * [Installing on Mac](Usage-Guide:-Installing-on-Mac)
-* [Creating a New Application](Usage-Guide:-Creating-a-New-Application)
+* [Creating a New Application](Creating-a-New-Application)
 
 ### Tutorials
 
