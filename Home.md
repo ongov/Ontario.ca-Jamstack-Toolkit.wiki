@@ -11,7 +11,7 @@
 ### Installation and Starting a New Application
 
 * [Installing on Windows](Usage/Installing%20on%20Windows)
-* [Installing on Windows](Usage/Installing%20on%20Windows)
+* [Installing on Windows](Installing%20on%20Windows)
 * [Installing on Mac](Installing%20on%20Mac)
 * [Creating a New Application](Creating%20a%20New%20Application)
 
