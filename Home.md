@@ -12,7 +12,7 @@
 
 * [Installing on Windows](Installing%20on%20Windows)
 * [Installing on Mac](Installing%20on%20Mac)
-* [Starting a New Application](Starting a New Application)
+* [Starting a New Application](Starting%20a%20New%20Application)
 
 ### Tutorials
 
