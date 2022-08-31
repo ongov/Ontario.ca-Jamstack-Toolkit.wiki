@@ -5,6 +5,7 @@
 
 ## Recommended
 * the [Git version control system](https://git-scm.com/download/win)
+  * While not strictly necessary, we use Git to manage the toolkit's source code, and certain non-core features require the use of Git
 
 ## Installation
 
