@@ -10,8 +10,8 @@
 
 ### Installation and Starting a New Application
 
-* [Installing on Windows](Usage-Guide:-Installing-on-Windows)
-* [Installing on Mac](Usage-Guide:-Installing-on-Mac)
+* [Installing on Windows](Installing-on-Windows)
+* [Installing on Mac](Installing-on-Mac)
 * [Creating a New Application](Creating-a-New-Application)
 
 ### Tutorials
