@@ -6,9 +6,9 @@
 ## Understanding the Jamstack pattern
 * [Why Jamstack?](Why%20Jamstack?)
 
-## Developer Guide
+## Usage Guides
 
-### Installation
+### Installation and Starting a New Application
 
 * [Installing on Windows](Installing%20on%20Windows)
 * [Installing on Mac](Installing%20on%20Mac)
