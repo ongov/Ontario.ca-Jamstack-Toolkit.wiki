@@ -35,11 +35,22 @@ You will be prompted to answer some questions:
 This will remove any local Git information, and the example pages and components
 ? Proceed? (y/N)
 Y
+
+? What is the English-language subfolder for deployment? 
+jamstack-tutorial
+
+? What is the French-language subfolder for deployment? 
+tutoriel-jamstack
+
+? What is the NPM package.json name for this project (use lowercase, hyphens and
+ underscores only)?
+? What is the NPM package.json name for this project (use lowercase, hyphens and
+ underscores only)? (new-jam-on-project) jamstack-tutorial
+
+? What is a short description for this project? (New Ontario.ca Jamstack Toolkit
+ project) Ontario.ca Jamstack Toolkit Tutorial Project
 ```
 
-```
-? What is the English-language subfolder for deployment? jamstack-tutorial
-```
 
 # Creating your first pages
 
