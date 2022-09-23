@@ -51,6 +51,8 @@ tutoriel-jamstack
  project) Ontario.ca Jamstack Toolkit Tutorial Project
 ```
 
+# Running the development server for the first time
+
 You now have a newly created project to start work with. If you'd like to look around before beginning to make changes, you can run the development server using this command:
 
 ```
