@@ -37,6 +37,10 @@ This will remove any local Git information, and the example pages and components
 Y
 ```
 
+```
+? What is the English-language subfolder for deployment? jamstack-tutorial
+```
+
 # Creating your first pages
 
 # Modifying the main content layout
