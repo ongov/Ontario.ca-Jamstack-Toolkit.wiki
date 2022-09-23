@@ -23,6 +23,12 @@ For other ways of installing the Toolkit if you do not use Git, please refer to 
 
 # Setting up a new project
 
+The Toolkit includes a command line tool you can use to initialize a new project from a fresh copy:
+
+```
+node jam-on.mjs new
+```
+
 # Creating your first pages
 
 # Modifying the main content layout
