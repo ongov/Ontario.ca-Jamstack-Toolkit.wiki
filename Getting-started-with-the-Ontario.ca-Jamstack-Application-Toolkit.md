@@ -8,9 +8,11 @@ You will need the [current LTS release of Node.js](https://nodejs.org/en/) and [
 
 You will need a fresh copy of the Toolkit to work on this tutorial. The easiest way is to clone the project using Git, the source code management tool used to develop the Toolkit:
 
-1. `git clone https://github.com/ongov/Ontario.ca-Jamstack-Application-Toolkit.git jamstack-toolkit-tutorial`
-2. `cd jamstack-toolkit-tutorial`
-3. `npm install`
+```
+git clone https://github.com/ongov/Ontario.ca-Jamstack-Application-Toolkit.git jamstack-toolkit-tutorial
+cd jamstack-toolkit-tutorial
+npm install
+```
 
 For other ways of installing the Toolkit if you do not use Git, please refer to the specific instructions for your operating system:
 
