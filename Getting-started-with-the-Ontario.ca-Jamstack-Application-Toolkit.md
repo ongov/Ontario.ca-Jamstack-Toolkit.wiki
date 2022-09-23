@@ -4,6 +4,8 @@ This tutorial introduces the Ontario.ca Jamstack Application Toolkit through a s
 
 You will need the [current LTS release of Node.js](https://nodejs.org/en/) and [Git](https://git-scm.com/) to follow the instructions below.
 
+A sample tutorial repo capturing progress at different stages is available at **[TKTK]**
+
 # Installation
 
 You will need a fresh copy of the Toolkit to work on this tutorial. The easiest way is to clone the project using Git, the source code management tool we use to develop the Toolkit:
