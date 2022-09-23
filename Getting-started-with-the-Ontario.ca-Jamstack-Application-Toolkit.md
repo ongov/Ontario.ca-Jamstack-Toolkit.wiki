@@ -57,7 +57,7 @@ You now have a newly created project to start work with. If you'd like to look a
 npm run serve
 ```
 
-...then visit [http://localhost:8080](http://localhost:8080) in your browser to see the current application.
+...then visit [http://localhost:8080](http://localhost:8080) in your browser to see the current application. In most cases, the development server will pick up changes you make automatically and reload. If you need to stop and restart it, you can do so using `Ctrl+C` and `npm run serve` again.
 
 # Creating your first pages
 
