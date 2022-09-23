@@ -29,7 +29,7 @@ The Toolkit includes a command line tool you can use to set up a new project fro
 node jam-on.mjs new
 ```
 
-You will be prompted to answer some questions:
+You will be prompted to answer some questions. The tutorial assumes these answers are used:
 
 ```
 This will remove any local Git information, and the example pages and components
@@ -51,6 +51,13 @@ tutoriel-jamstack
  project) Ontario.ca Jamstack Toolkit Tutorial Project
 ```
 
+You now have a newly created project to start work with. If you'd like to look around before beginning to make changes, you can run the development server using this command:
+
+```
+npm run serve
+```
+
+...then visit `localhost:8080` in your browser to see the current application.
 
 # Creating your first pages
 
