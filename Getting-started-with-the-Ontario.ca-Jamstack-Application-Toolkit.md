@@ -57,7 +57,7 @@ You now have a newly created project to start work with. If you'd like to look a
 npm run serve
 ```
 
-...then visit `[localhost:8080](http://localhost:8080)` in your browser to see the current application.
+...then visit [http://localhost:8080](http://localhost:8080) in your browser to see the current application.
 
 # Creating your first pages
 
