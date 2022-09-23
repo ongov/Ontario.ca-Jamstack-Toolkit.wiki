@@ -29,6 +29,9 @@ The Toolkit includes a command line tool you can use to initialize a new project
 node jam-on.mjs new
 ```
 
+> `This will remove any local Git information, and the example pages and components
+? Proceed? (y/N)`
+
 # Creating your first pages
 
 # Modifying the main content layout
