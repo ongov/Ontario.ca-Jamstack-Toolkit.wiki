@@ -99,7 +99,7 @@ npm run serve
 
 3. Open your web browser and navigate to [http://localhost:8080](http://localhost:8080) to see your application.
 
-You’ll be able to visit the site locally at `http://localhost:8000/` for as long as the development server is running. In most cases, when you make changes to the code in your project, the development server will automatically pick those changes up and reload the page in the web browser.
+You’ll be able to visit the site locally at `http://localhost:8000/` for as long as the development server is running. In many cases, when you make changes to the code in your project, the development server will automatically detect those changes and reload the app in the web browser.
 
 To stop running the development server, go back to your command line window and press `ctrl+c.` To start it again, run `npm run serve` again.
 
