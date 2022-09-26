@@ -25,7 +25,7 @@ For other ways of installing the Toolkit if you do not use Git, please refer to 
 
 Once you've cloned the toolkit, you can configure your copy to provide a foundation for your Ontario.ca application. This is easy to do with a command from the Toolkit's command line interface (CLI): `node jam-on.mjs new`
 
-This command brings up an interactive prompt that asks you questions about the application you want to build. After you enter all the information, the CLI uses your answers to automatically generate your new Ontario.ca application.
+This command brings up an interactive prompt that asks you questions about the application you want to build. After you enter all the information, the CLI uses your answers to automatically configure your new Ontario.ca application.
 
 Let’s work through the steps in this process:
 
