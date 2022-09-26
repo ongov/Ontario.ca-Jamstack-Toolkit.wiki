@@ -23,43 +23,85 @@ For other ways of installing the Toolkit if you do not use Git, please refer to 
 
 # Setting up a new project
 
-The Toolkit includes a command line tool you can use to set up a new project from a fresh copy:
+Once you've cloned the toolkit, you can configure your copy to provide a foundation for your Ontario.ca application. This is easy to do with a command from the Toolkit's command line interface (CLI): `node jam-on.mjs new`
+
+This command brings up an interactive prompt that asks you questions about the application you want to build. After you enter all the information, the CLI uses your answers to automatically generate your new Ontario.ca application.
+
+Let’s work through the steps in this process:
+
+1. Open the command line, and use the `cd` command to change directories into the folder you created by cloning the Toolkit. For example, if you cloned the Toolkit onto your desktop, you might enter:
+
+```
+cd ~/Desktop/Ontario.ca-Jamstack-Application-Toolkit
+```
+
+2. Run the following command from the command line. This will start up the interactive prompt to help you configure a new Ontario.ca application.
 
 ```
 node jam-on.mjs new
 ```
 
-You will be prompted to answer some questions. The tutorial assumes these answers are used:
+3. The first prompt lets you know that the configuration process will remove any pre-existing configuration that came with your Toolkit clone. Enter `Y` to acknowledge this and continue with the configuration process.
 
 ```
 This will remove any local Git information, and the example pages and components
-? Proceed? (y/N)
-Y
-
-? What is the English-language subfolder for deployment? 
-jamstack-tutorial
-
-? What is the French-language subfolder for deployment? 
-tutoriel-jamstack
-
-? What is the NPM package.json name for this project (use lowercase, hyphens and
- underscores only)?
-? What is the NPM package.json name for this project (use lowercase, hyphens and
- underscores only)? (new-jam-on-project) jamstack-tutorial
-
-? What is a short description for this project? (New Ontario.ca Jamstack Toolkit
- project) Ontario.ca Jamstack Toolkit Tutorial Project
+Proceed? (y/N)
+✔ Y
 ```
+
+4. When the prompt asks, **What is the English-language subfolder for deployment?**, enter the English name for your application. This name will also provide the English URL for your app on Ontario.ca. For example, we'll use `jamstack-tutorial` for this tutorial, which will mount the English application at Ontario.ca/jamstack-tutorial.
+
+```
+What is the English-language subfolder for deployment? 
+✔ jamstack-tutorial
+```
+
+5. When the prompt asks, **What is the French-language subfolder for deployment?**, enter the French name for your application. Like the English name, the French name you select will also provide the French URL for your app on Ontario.ca. We'll use `tutoriel-jamstack`.
+
+```
+What is the French-language subfolder for deployment? 
+✔ tutoriel-jamstack
+```
+
+6. When the prompt asks, **What is the NPM package.json name for this project (use lowercase, hyphens and underscores only)?**, provide a name to identify your application to the systems that will integrate your application with the rest of Ontario.ca. For this tutorial, we'll use the same name as our English subfolder name, `jamstack-tutorial`.
+
+```
+What is the NPM package.json name for this project (use lowercase, hyphens and underscores only)?
+✔ jamstack-tutorial
+```
+
+7. When the prompt asks, **What is a short description for this project?**, provide a short, one-line summary of your application.
+```
+What is a short description for this project?
+✔ Ontario.ca Jamstack Toolkit Tutorial Project
+```
+
+You now have a configured project to start building with!
 
 # Running the development server for the first time
 
-You now have a newly created project to start work with. If you'd like to look around before beginning to make changes, you can run the development server using this command:
+You’ve configured the code for your app, but what does it actually look like in a web browser like Safari or Google Chrome? To find out, you’ll first need to start up your app's local development server.
 
+The development server is useful for when you’re working on your app from your own computer. When your development server is running, you can use a web browser to interact with your local copy of your app, test out changes to your code, and make sure that it works before you publish a new version of your app to Ontario.ca.
+
+To start up your development server, do the following:
+
+1. In the command line, make sure you're in the directory you created when you cloned the Toolkit. If not, use the `cd` command to change into the directory:
+
+```
+cd ~/Desktop/Ontario.ca-Jamstack-Application-Toolkit
+```
+
+2. From your site directory, start the development server by running the following command:
 ```
 npm run serve
 ```
 
-...then visit [http://localhost:8080](http://localhost:8080) in your browser to see the current application. In most cases, the development server will pick up changes you make automatically and reload. If you need to stop and restart it, you can do so using `Ctrl+C` and `npm run serve` again.
+3. Open your web browser and navigate to [http://localhost:8080](http://localhost:8080) to see your application.
+
+You’ll be able to visit the site locally at `http://localhost:8000/` for as long as the development server is running. In most cases, when you make changes to your app's server, the development server will automatically pick those up changes up and reload the page in the web browser.
+
+To stop running the development server, go back to your command line window and press `ctrl+c.` To start it again, run `npm run serve` again.
 
 # Creating your first pages
 
