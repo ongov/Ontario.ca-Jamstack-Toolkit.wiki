@@ -105,6 +105,10 @@ To stop running the development server, go back to your command line window and 
 
 # Modifying the main content layout
 
+A newly created project has two starting pages created automatically, one for English and one for French. In your project directory if you've followed the instructions above, these pages will be located at:
+* `/src/jamstack-tutorial.njk` (English)
+* `/src/tutoriel-jamstack.njk` (French)
+
 # Creating reusable components
 
 # Using external APIs
