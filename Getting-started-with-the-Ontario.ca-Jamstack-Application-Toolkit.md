@@ -103,8 +103,6 @@ You’ll be able to visit the site locally at `http://localhost:8000/` for as lo
 
 To stop running the development server, go back to your command line window and press `ctrl+c.` To start it again, run `npm run serve` again.
 
-# Creating your first pages
-
 # Modifying the main content layout
 
 # Creating reusable components
