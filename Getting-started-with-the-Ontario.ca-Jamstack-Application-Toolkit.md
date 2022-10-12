@@ -127,7 +127,9 @@ English Page.
 
 The first part of the page between the two `---` dividers is referred to as [front matter data](https://www.11ty.dev/docs/data-frontmatter/) and is used to supply options needed to render the page. After the second `---` divider is the content unique to this page, which you will see is quite short.
 
-All non-unique elements of the page are supplied by referencing a layout template, as in the first line of the front matter: `layout: core/layout.njk`. Let's take at the source code of that file in `/src/_includes/core/layout.njk`:
+For now, we'll ignore other parts of the front matter except the `layout` value, and come back to them later where appropriate. 
+
+All non-unique elements of a page are supplied by referencing a layout template, as in the first line of the front matter: `layout: core/layout.njk`. Let's take at the source code of that file in `/src/_includes/core/layout.njk`:
 
 ```
 <!DOCTYPE html>
@@ -146,6 +148,8 @@ All non-unique elements of the page are supplied by referencing a layout templat
     </body>
 </html>
 ```
+
+This layout template and other template files throughout the project are written using the [Nunjucks template language](https://www.11ty.dev/docs/languages/nunjucks/), one of several different template languages supported by [Eleventy](https://www.11ty.dev/docs/languages/).
 
 # Creating reusable components
 
