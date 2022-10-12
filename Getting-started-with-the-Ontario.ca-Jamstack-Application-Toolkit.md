@@ -125,6 +125,28 @@ published_date: 2022-09-29T17:21:21.018Z
 English Page.
 ```
 
+The first part of the page between the two `---` dividers is referred to as [front matter data](https://www.11ty.dev/docs/data-frontmatter/) and is used to supply options needed to render the page. After the second `---` divider is the content unique to this page, which you will see is quite short.
+
+All non-unique elements of the page are supplied by referencing a layout template, as in the first line of the front matter: `layout: core/layout.njk`. Let's take at the source code of that file in `/src/_includes/core/layout.njk`:
+
+```
+<!DOCTYPE html>
+<html lang="{{ lang or 'en' }}">
+    <head>
+    <title>{{ title }}</title>
+    <link href="{{ globals.assetsRoot }}/css/style.css" rel="stylesheet" />
+    {% include "app/_head_custom.njk" %}
+    </head>
+    <body>
+
+    {% include "core/_icon_definitions.njk" %}
+    {% include "core/_header.njk" %}
+    {% include "app/_main_content.njk" %}
+    {% include "core/_footer.njk" %}
+    </body>
+</html>
+```
+
 # Creating reusable components
 
 # Using external APIs
