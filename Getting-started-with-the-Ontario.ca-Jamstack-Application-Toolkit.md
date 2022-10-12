@@ -178,6 +178,22 @@ In both cases, the double curly braces will be replaced with the referenced valu
 
 > In the case of `{{ content | safe }}`, the `safe` part after the `|` is a [filter](https://www.11ty.dev/docs/filters/) indicating that this content is safe to insert without escaping HTML or Javascript. Only use `safe` for content under your control, such as other page templates that are part of your project source.
 
+Let's modify the content of `jamstack-tutorial.njk` first to what's below:
+
+```
+---
+layout: core/layout.njk
+title: "Ontario.ca Jamstack Application Toolkit Tutorial"
+creator: <yourFirstName>
+fr_page_url: "/tutoriel-jamstack"
+date: 2022-09-29T17:21:21.018Z
+published_date: 2022-09-29T17:21:21.018Z
+---
+<p>Welcome to the Ontario.ca Jamstack Application Toolkit Tutorial!</p>
+
+<p>This version of the tutorial is being worked on by {{ creator }}.</p>
+```
+
 # Creating reusable components
 
 # Using external APIs
