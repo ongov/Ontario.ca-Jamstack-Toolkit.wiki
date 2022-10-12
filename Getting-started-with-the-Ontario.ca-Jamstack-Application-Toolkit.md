@@ -151,6 +151,33 @@ All non-unique elements of a page are supplied by referencing a layout template,
 
 This layout template and other template files throughout the project are written using the [Nunjucks template language](https://www.11ty.dev/docs/languages/nunjucks/), one of several different template languages supported by [Eleventy](https://www.11ty.dev/docs/languages/). All template files should be placed in the `src/_includes` directory, and can then be included when creating pages using the Nunjucks `include` directive: `{% include "app/_main_content.njk" %}`
 
+> You will see folders and files whose names include `core` and `app` throughout your project. We'll discuss this convention in more detail later, but for now what's important to know is the files whose names or parent folder names include `core` should not be modified.
+
+You are in full control of the page template between the header and footer, and can modify the template file `/src/_includes/app/_main_content.njk` to change elements or layout. Let's do that now and look at the source code of `_main_content.njk`:
+
+```
+<div class="ontario-row">
+    <div class="ontario-column ontario-small-12">
+        <h1>{{ title }}</h1>
+    </div>
+</div>
+<div class="ontario-row maincontent__container">
+    <div class="ontario-column ontario-small-12">
+        {{ content | safe }}
+    </div>
+</div>
+```
+
+You will see this template looks like a standard fragment of HTML except in two places:
+* `<h1>{{ title }}</h1>`
+* `{{ content | safe }}`
+
+In both cases, the double curly braces will be replaced with the referenced values:
+* In the first case, with the `title` value from the page front matter
+* In the second case, with the actual content of the page
+
+> In the case of `{{ content | safe }}`, the `safe` part after the `|` is a [filter](https://www.11ty.dev/docs/filters/) indicating that this content is safe to insert without escaping HTML or Javascript. Only use `safe` for content under your control, such as other page templates that are part of your project source.
+
 # Creating reusable components
 
 # Using external APIs
