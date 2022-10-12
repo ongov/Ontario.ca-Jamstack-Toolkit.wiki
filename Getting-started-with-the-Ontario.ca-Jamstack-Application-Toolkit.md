@@ -103,11 +103,27 @@ You’ll be able to visit the site locally at `http://localhost:8000/` for as lo
 
 To stop running the development server, go back to your command line window and press `ctrl+c.` To start it again, run `npm run serve` again.
 
-# Modifying the main content layout
+# Modifying pages and main content layout
 
-A newly created project has two starting pages created automatically, one for English and one for French. In your project directory if you've followed the instructions above, these pages will be located at:
+A newly created project has two beginning pages created automatically, one for English and one for French. In your project directory if you've followed the instructions above, the source code for these pages will be located at:
 * `/src/jamstack-tutorial.njk` (English)
 * `/src/tutoriel-jamstack.njk` (French)
+
+And when running the development server, the pages rendered from the source are available at:
+* `http://localhost:8080/jamstack-tutorial/` (English)
+* `http://localhost:8080/tutoriel-jamstack/` (French)
+
+Let's take a look at the source code in `jamstack-tutorial.njk` in detail to understand more about how to create and modify pages:
+```
+---
+layout: core/layout.njk
+title: "Ontario.ca Jamstack Application Toolkit"
+fr_page_url: "/tutoriel-jamstack"
+date: 2022-09-29T17:21:21.018Z
+published_date: 2022-09-29T17:21:21.018Z
+---
+English Page.
+```
 
 # Creating reusable components
 
