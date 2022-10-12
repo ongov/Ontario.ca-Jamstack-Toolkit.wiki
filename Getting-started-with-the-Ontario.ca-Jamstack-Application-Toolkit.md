@@ -211,6 +211,13 @@ Let's also modify `_main_content.njk`:
         [sidebar content will go here later!]
     </div>
 </div>
+
+Again, when running the development server, these changes will be picked up and reloaded automatically.
+
+In this section, we've seen two key parts of building your own applications based off the Jamstack Toolkit:
+* Modifying individual page content in `jamstack-tutorial.njk`
+* Modifying global elements between the header and footer in `_main_content.njk`
+
 ```
 
 # Creating reusable components
