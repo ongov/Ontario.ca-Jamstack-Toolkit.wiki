@@ -149,7 +149,7 @@ All non-unique elements of a page are supplied by referencing a layout template,
 </html>
 ```
 
-This layout template and other template files throughout the project are written using the [Nunjucks template language](https://www.11ty.dev/docs/languages/nunjucks/), one of several different template languages supported by [Eleventy](https://www.11ty.dev/docs/languages/).
+This layout template and other template files throughout the project are written using the [Nunjucks template language](https://www.11ty.dev/docs/languages/nunjucks/), one of several different template languages supported by [Eleventy](https://www.11ty.dev/docs/languages/). All template files should be placed in the `src/_includes` directory, and can then be included when creating pages using the Nunjucks `include` directive: `{% include "app/_main_content.njk" %}`
 
 # Creating reusable components
 
