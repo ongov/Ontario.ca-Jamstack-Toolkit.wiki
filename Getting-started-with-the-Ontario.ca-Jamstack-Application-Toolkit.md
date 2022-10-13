@@ -239,6 +239,23 @@ Second, add the following code to that file:
 </ul>
 ```
 
+Finally, we'll update `_main_content.njk` to include this new component:
+```
+<div class="ontario-row">
+    <div class="ontario-column ontario-small-12">
+        <h1>{{ title }}</h1>
+    </div>
+</div>
+<div class="ontario-row maincontent__container">
+    <div class="ontario-column ontario-small-7">
+        {{ content | safe }}
+    </div>
+    <div class="ontario-column ontario-small-5">        
+        {% include "app/components/_sidebar.njk" %}
+    </div>
+</div>
+```
+
 # Translation and locale files
 
 # Using external APIs
