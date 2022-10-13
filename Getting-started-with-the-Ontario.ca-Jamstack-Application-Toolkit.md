@@ -221,4 +221,6 @@ In this section, we've seen two key parts of building your own applications base
 
 # Creating reusable components
 
+# Translation and locale files
+
 # Using external APIs
