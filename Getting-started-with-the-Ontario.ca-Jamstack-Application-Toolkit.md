@@ -256,6 +256,8 @@ Finally, we'll update `_main_content.njk` to include this new component:
 </div>
 ```
 
+As the component itself admits, it's not very exciting just yet, but it does have access to data from the parent page's front matter. We'll work with this component in the next few steps to make it more interesting!
+
 # Translation and locale files
 
 # Using external APIs
