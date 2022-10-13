@@ -221,6 +221,24 @@ In this section, we've seen two key parts of building your own applications base
 
 # Creating reusable components
 
+After the last step, we have a sidebar in our layout, but nothing in it. We'll create a reusable component to place in the sidebar now.
+
+First, create a new file:
+* `/src/_includes/app/components/_sidebar.njk`
+
+> In organizing our code in both the Jamstack Toolkit and this tutorial, we follow the convention that reusable components are placed in a subfolder called `components`. This isn't required by Eleventy, but it helps us keep our project organized.
+
+Second, add the following code to that file:
+```
+<h2>Hello, World!</h2>
+<p>This sidebar is just an example of building a reusable component right now. It's not very exciting.</p>
+<p>We have access to all the front matter data of the parent page in this component:</p>
+<ul>
+<li><strong>Page Title: </strong>{{ title }}</li>
+<li><strong>Page Creator: </strong>{{ creator }}</li>
+</ul>
+```
+
 # Translation and locale files
 
 # Using external APIs
