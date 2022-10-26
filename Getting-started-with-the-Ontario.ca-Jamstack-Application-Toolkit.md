@@ -76,7 +76,7 @@ What is a short description for this project?
 ✔ Ontario.ca Jamstack Toolkit Tutorial Project
 ```
 
-You now have a configured project to start building with!
+You now have a configured project and can start building!
 
 # Running the development server for the first time
 
