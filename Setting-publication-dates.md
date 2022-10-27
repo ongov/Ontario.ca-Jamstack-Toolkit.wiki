@@ -1,5 +1,3 @@
-## Publication and updated dates for pages
-
 The toolkit incudes a component to make handling publication and updated dates for pages easier that matches the style of pages published with the Ontario.ca CMS.
 
 Any pages using it should include the following in their [front matter](https://www.11ty.dev/docs/data-frontmatter/):
