@@ -23,3 +23,4 @@
 * [Providing content in different languages](Providing-content-in-different-languages)
 * [Setting publication dates](Setting-publication-dates)
 * [Adding custom tags](Adding-custom-tags)
+* [Updating your application with a new version of the toolkit](https://github.com/ongov/Ontario.ca-Jamstack-Application-Toolkit/wiki/Updating-your-application-with-a-new-version-of-the-toolkit)
