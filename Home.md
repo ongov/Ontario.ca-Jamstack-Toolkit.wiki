@@ -5,13 +5,13 @@
 * [About the toolkit](About-the-toolkit)
 * [What is Jamstack?](Why-is-Jamstack?)
 
-## Usage Guides
+## Usage guides
 
-### Installation and Starting a New Application
+### Installation and starting a new application
 
 * [Installing on Windows](Installing-on-Windows)
 * [Installing on Mac](Installing-on-Mac)
-* [Creating a New Application](Creating-a-New-Application)
+* [Creating a new application](Creating-a-new-application)
 
 ## Tutorials
 
