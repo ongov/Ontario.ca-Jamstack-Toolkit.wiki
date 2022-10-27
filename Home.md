@@ -16,6 +16,7 @@
 
 ### Working with the toolkit
 * [Setting page headers and footers](Setting-page-headers-and-footers)
+* [Providing content in different languages](Providing-content-in-different-languages)
 
 ## Tutorials
 
