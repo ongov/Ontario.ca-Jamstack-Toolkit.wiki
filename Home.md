@@ -17,10 +17,10 @@
 * [Installing on Mac](Installing-on-Mac)
 * [Creating a new application](Creating-a-new-application)
 * [Navigating the file structure](Navigating-the-file-structure)
+* [Running the development server](Running-the-development-server)
 
 ### Working with the toolkit
 * [Setting page headers and footers](Setting-page-headers-and-footers)
 * [Providing content in different languages](Providing-content-in-different-languages)
-* [Setting front-matter data](Setting-front-matter-data)
+* [Setting publication dates](Setting-publication-dates)
 * [Adding custom tags](Adding-custom-tags)
-* [Running the development server](Running-the-development-server)
