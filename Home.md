@@ -22,3 +22,5 @@
 * [Setting page headers and footers](Setting-page-headers-and-footers)
 * [Providing content in different languages](Providing-content-in-different-languages)
 * [Setting front-matter data](Setting-front-matter-data)
+* [Adding custom tags](Adding-custom-tags)
+* [Running the development server](Running-the-development-server)
