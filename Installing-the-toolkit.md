@@ -20,7 +20,8 @@ While not strictly necessary, certain non-core features of the toolkit require G
 * Enter the folder
 * Run `npm install` to install project dependencies
 
-## Next steps
+## Exploring the examples
 
-* `npm run serve` if you would like to look at the examples
-* [Creating a new application](Creating-a-new-application) when you are ready to start work on your own application
+A fresh installation contains some example pages and components that can give you more of a sense of how the toolkit works. These can be removed using the steps in [Creating a new application](https://github.com/ongov/Ontario.ca-Jamstack-Application-Toolkit/wiki/Creating-a-new-application).
+
+Run `npm run serve` if you would like to look at the examples in your browser.
