@@ -1,7 +1,3 @@
-## Custom head tags
-
-Insert any needed custom tags for the `<head></head>` portion of the site layout in `src/_includes/core/_head_custom.njk`.
-
 ## Publication and updated dates for pages
 
 The toolkit incudes a component to make handling publication and updated dates for pages easier that matches the style of pages published with the Ontario.ca CMS.
