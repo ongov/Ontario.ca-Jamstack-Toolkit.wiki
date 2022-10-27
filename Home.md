@@ -12,11 +12,10 @@
 * [Installing on Windows](Installing-on-Windows)
 * [Installing on Mac](Installing-on-Mac)
 * [Creating a new application](Creating-a-new-application)
+* [Navigating the file structure](Navigating-the-file-structure)
 
 ### Working with the toolkit
-
-* [Navigating the file structure](Navigating-the-file-structure)
-* [Using Ontario Design System components](Using-Ontario-Design-System-components)
+* [Setting page headers and footers](Setting-page-headers-and-footers)
 
 ## Tutorials
 
