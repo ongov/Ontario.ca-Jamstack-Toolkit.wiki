@@ -16,6 +16,7 @@
 ### Working with the toolkit
 
 * [Navigating the file structure](Navigating-the-file-structure)
+* [Using Ontario Design System components](Using-Ontario-Design-System-components)
 
 ## Tutorials
 
