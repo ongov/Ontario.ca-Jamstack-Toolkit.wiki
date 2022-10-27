@@ -13,6 +13,10 @@
 * [Installing on Mac](Installing-on-Mac)
 * [Creating a new application](Creating-a-new-application)
 
+### Working with the toolkit
+
+* [Navigating the file structure](Navigating-the-file-structure)
+
 ## Tutorials
 
 * [Getting started with the Ontario.ca Jamstack Application Toolkit](Getting%20started%20with%20the%20Ontario.ca%20Jamstack%20Application%20Toolkit)
