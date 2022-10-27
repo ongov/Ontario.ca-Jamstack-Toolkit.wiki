@@ -13,8 +13,7 @@
 
 ### Installation and starting a new application
 
-* [Installing on Windows](Installing-on-Windows)
-* [Installing on Mac](Installing-on-Mac)
+* [Installing the toolkit](Installing-the-toolkit)
 * [Creating a new application](Creating-a-new-application)
 * [Navigating the file structure](Navigating-the-file-structure)
 * [Running the development server](Running-the-development-server)
