@@ -2,9 +2,8 @@
 
 ## Welcome
 * [Introduction](Introduction)
-
-## Understanding the Jamstack pattern
-* [Why Jamstack?](Why%20Jamstack?)
+* [About the toolkit](About-the-toolkit)
+* [Why Jamstack?](Why-Jamstack?)
 
 ## Usage Guides
 
