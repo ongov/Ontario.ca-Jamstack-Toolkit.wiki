@@ -3,7 +3,7 @@
 ## Welcome
 * [Introduction](Introduction)
 * [About the toolkit](About-the-toolkit)
-* [Why Jamstack?](Why-Jamstack?)
+* [What is Jamstack?](Why-is-Jamstack?)
 
 ## Usage Guides
 
