@@ -5,6 +5,10 @@
 * [About the toolkit](About-the-toolkit)
 * [What is Jamstack?](Why-is-Jamstack?)
 
+## Tutorial
+
+* [Getting started with the Ontario.ca Jamstack Application Toolkit](Getting%20started%20with%20the%20Ontario.ca%20Jamstack%20Application%20Toolkit)
+
 ## Usage guides
 
 ### Installation and starting a new application
@@ -17,7 +21,4 @@
 ### Working with the toolkit
 * [Setting page headers and footers](Setting-page-headers-and-footers)
 * [Providing content in different languages](Providing-content-in-different-languages)
-
-## Tutorials
-
-* [Getting started with the Ontario.ca Jamstack Application Toolkit](Getting%20started%20with%20the%20Ontario.ca%20Jamstack%20Application%20Toolkit)
+* [Setting front-matter data](Setting-front-matter-data)
