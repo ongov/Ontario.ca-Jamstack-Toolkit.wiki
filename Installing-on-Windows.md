@@ -1,9 +1,9 @@
-# Prerequisites
+## Prerequisites
 
-## Required
+### Required
 * the [LTS release of the Node.js runtime](https://nodejs.org/en/download/)
 
-## Recommended
+### Recommended
 * the [Git version control system](https://git-scm.com/download/win)
   * While not strictly necessary, we use Git to manage the toolkit's source code, and certain non-core features require the use of Git
 
@@ -13,7 +13,7 @@
 * Enter the folder
 * Run `npm install` to install project dependencies
 
-## Next Steps
+## Next steps
 
 * `npm run serve` if you would like to look at the examples
-* [Creating a New Application](Creating%20a%20New%20Application) when you are ready to start work on your own application
+* [Creating a new application](Creating-a-new-application) when you are ready to start work on your own application
