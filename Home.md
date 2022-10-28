@@ -1,7 +1,7 @@
 # Ontario.ca Jamstack Application Toolkit
 
 * [About the toolkit](About-the-toolkit)
-* [What is Jamstack?](Why-is-Jamstack?)
+* [What is Jamstack?](What-is-Jamstack?)
 
 ## Tutorial
 
