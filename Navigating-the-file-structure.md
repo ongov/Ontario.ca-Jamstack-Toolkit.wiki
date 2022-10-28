@@ -67,8 +67,8 @@ A freshly cloned copy of the Ontario.ca Jamstack Application Toolkit includes th
 - `CONTRIBUTING.md` - contribution guidelines
 - `jam-on.mjs` - command-line tool for setting up and updating projects
 - `LICENSE.txt` - project open source license
-- `package-lock.json` - [NPM lock file](https://docs.npmjs.com/cli/v8/configuring-npm/package-lock-json)
-- `package.json` - [NPM configuration file](https://docs.npmjs.com/cli/v8/configuring-npm/package-json)
+- `package-lock.json` - [npm lock file](https://docs.npmjs.com/cli/v8/configuring-npm/package-lock-json)
+- `package.json` - [npm configuration file](https://docs.npmjs.com/cli/v8/configuring-npm/package-json)
 - `README.md` - main product README file
 
 ## `core` and `app`
