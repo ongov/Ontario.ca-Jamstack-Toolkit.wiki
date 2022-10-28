@@ -1,4 +1,4 @@
-# Ontario.ca Jamstack Application Toolkit
+# [Docs](Home)
 
 [About the toolkit](About-the-toolkit)
 
