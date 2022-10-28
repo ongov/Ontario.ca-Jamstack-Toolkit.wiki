@@ -12,7 +12,7 @@ The steps to download and install Git depend on your operating system. Follow th
   * [Install Git on Windows](https://git-scm.com/download/win)
   * [Install Git on Mac](https://git-scm.com/download/mac)
 
-While not strictly necessary, certain non-core features of the toolkit require Git.
+While you are not required to use Git when working with the toolkit, some non-essential features (such as [setting publication dates](Setting-publication-dates)) rely on it.
 
 ## Installation
 
