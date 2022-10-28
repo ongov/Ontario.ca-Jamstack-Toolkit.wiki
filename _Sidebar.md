@@ -1,4 +1,4 @@
-# [Docs](Home)
+# [Documentation](Home)
 
 [About the toolkit](About-the-toolkit)
 
