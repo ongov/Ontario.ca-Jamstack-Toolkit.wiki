@@ -6,7 +6,7 @@
 
 ## Tutorial
 
-[Getting started with the Ontario.ca Jamstack Application Toolkit](Getting-started-with-the-Ontario.ca-Jamstack-Application-Toolkit)
+[Getting started with the Ontario.ca Jamstack Toolkit](Getting-started-with-the-Ontario.ca-Jamstack-Toolkit)
 
 ## Usage guides
 
