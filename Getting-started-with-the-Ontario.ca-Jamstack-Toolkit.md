@@ -1,6 +1,6 @@
 # Introduction
 
-This tutorial introduces the Ontario.ca Jamstack Application Toolkit through a sample project.
+This tutorial introduces the Ontario.ca Jamstack Toolkit through a sample project.
 
 You will need the [current LTS release of Node.js](https://nodejs.org/en/) and [Git](https://git-scm.com/) to follow the instructions below.
 
@@ -8,7 +8,7 @@ A sample tutorial repo capturing progress at different stages is available at **
 
 # Installation
 
-You will need a fresh copy of the Toolkit to work on this tutorial. The easiest way is to clone the project using Git, the source code management tool we use to develop the Toolkit:
+You will need a fresh copy of the toolkit to work on this tutorial. The easiest way is to clone the project using Git, the source code management tool we use to develop the Toolkit:
 
 ```
 git clone https://github.com/ongov/Ontario.ca-Jamstack-Application-Toolkit.git jamstack-toolkit-tutorial
@@ -16,20 +16,15 @@ cd jamstack-toolkit-tutorial
 npm install
 ```
 
-For other ways of installing the Toolkit if you do not use Git, please refer to the specific instructions for your operating system:
-
-* [Installing on Mac](Installing-on-Mac)
-* [Installing on Windows](Installing-on-Windows)
-
 # Setting up a new project
 
-Once you've cloned the toolkit, you can configure your copy to provide a foundation for your Ontario.ca application. This is easy to do with a command from the Toolkit's command line interface (CLI): `node jam-on.mjs new`
+Once you've cloned the toolkit, you can configure your copy to provide a foundation for your Ontario.ca application. This is easy to do with a command from the toolkit's command line interface (CLI): `node jam-on.mjs new`
 
 This command brings up an interactive prompt that asks you questions about the application you want to build. After you enter all the information, the CLI uses your answers to automatically configure your new Ontario.ca application.
 
 Let’s work through the steps in this process:
 
-1. Open the command line, and use the `cd` command to change directories into the folder you created by cloning the Toolkit. For example, if you cloned the Toolkit onto your desktop, you might enter:
+1. Open the command line, and use the `cd` command to change directories into the folder you created by cloning the toolkit. For example, if you cloned the toolkit onto your desktop, you might enter:
 
 ```
 cd ~/Desktop/Ontario.ca-Jamstack-Application-Toolkit
@@ -41,7 +36,7 @@ cd ~/Desktop/Ontario.ca-Jamstack-Application-Toolkit
 node jam-on.mjs new
 ```
 
-3. The first prompt lets you know that the configuration process will remove any pre-existing configuration that came with your Toolkit clone. Enter `Y` to acknowledge this and continue with the configuration process.
+3. The first prompt lets you know that the configuration process will remove any pre-existing configuration that came with your toolkit clone. Enter `Y` to acknowledge this and continue with the configuration process.
 
 ```
 This will remove any local Git information, and the example pages and components
@@ -86,7 +81,7 @@ The development server is useful for when you’re working on your app from your
 
 To start up your development server, do the following:
 
-1. In the command line, make sure you're in the directory you created when you cloned the Toolkit. If not, use the `cd` command to change into the directory:
+1. In the command line, make sure you're in the directory you created when you cloned the toolkit. If not, use the `cd` command to change into the directory:
 
 ```
 cd ~/Desktop/Ontario.ca-Jamstack-Application-Toolkit
@@ -215,7 +210,7 @@ Let's also modify `_main_content.njk`:
 
 When running the development server, these changes will be picked up and reloaded automatically.
 
-In this section, we've seen two key parts of building your own applications based off the Jamstack Toolkit:
+In this section, we've seen two key parts of building your own applications based off the Ontario.ca Jamstack Toolkit:
 * Modifying individual page content in `jamstack-tutorial.njk`
 * Modifying global elements between the header and footer in `_main_content.njk`
 
@@ -226,7 +221,7 @@ After the last step, we have a sidebar in our layout, but nothing in it. We'll c
 First, create a new file:
 * `/src/_includes/app/components/_sidebar.njk`
 
-> In organizing our code in both the Jamstack Toolkit and this tutorial, we follow the convention that reusable components are placed in a subfolder called `components`. This isn't required by Eleventy, but it helps us keep our project organized.
+> In organizing our code in both the toolkit and this tutorial, we follow the convention that reusable components are placed in a subfolder called `components`. This isn't required by Eleventy, but it helps us keep our project organized.
 
 Second, add the following code to that file:
 ```
@@ -256,8 +251,4 @@ Finally, we'll update `_main_content.njk` to include this new component:
 </div>
 ```
 
-As the component itself admits, it's not very exciting just yet, but it does have access to data from the parent page's front matter. We'll work with this component in the next few steps to make it more interesting!
-
-# Translation and locale files
-
-# Using external APIs
+As the component itself admits, it's not very exciting just yet, but it does have access to data from the parent page's front matter.
