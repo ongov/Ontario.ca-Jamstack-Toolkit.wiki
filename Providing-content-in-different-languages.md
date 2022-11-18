@@ -1,6 +1,6 @@
-The Ontario.ca Jamstack Application Toolkit includes features to support building in both official languages of Ontario.ca.
+The Ontario.ca Jamstack Toolkit includes features to support building in both official languages of Ontario.ca.
 
-## Translating Pages
+## Translating pages
 
 The simplest way of maintaining parallel English and French pages is to maintain two pages that reference each other through their front matter.
 
@@ -9,7 +9,7 @@ The simplest way of maintaining parallel English and French pages is to maintain
 
 This structure above allows the language switcher link to be appropriately generated in the header when building the site.
 
-## Maintaining Locale Files
+## Maintaining locale files
 
 For translating components used on both English and French pages, we use locale files. You can add items to `src/_data/app/app-locale-strings.json` and the localized string gets injected into the page with a custom filter, `localeString`, according to the current page language.
 
@@ -29,7 +29,7 @@ Content can be organized using nested keys. As seen below, you can group by page
 To inject the content into your template, use the `localeString` filter:
 
 ```html
-<h2>{{ "homePage.title" | localeString}}</h2>
+<h2>{{ "homePage.title" | localeString }}</h2>
 ```
 
 To keep things clean, especially when dealing with images and links, markup can be added to the content file using two additional filters: `markdown` and `safe`. Using the `safe` filter sanitizes the markdown.
