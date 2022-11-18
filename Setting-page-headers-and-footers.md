@@ -26,6 +26,4 @@ The footer style is set in `src/_data/app/app-globals.js`.
 
 For full details and guidelines on footer styles in the Ontario Design System, consult the [documentation on Ontario.ca footers](https://designsystem.ontario.ca/components/detail/footers.html).
 
-To set the footer style differently for specific pages from the global config, you can specify it in the YAML front matter of the page:
-
-> `footerType: expanded`
+To set the footer style differently for specific pages from the global config, you can specify it in the YAML front matter of the page: `footerType: expanded`
