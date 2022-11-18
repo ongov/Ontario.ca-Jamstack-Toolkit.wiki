@@ -12,7 +12,7 @@
 
 ## Git Hooks
 
-- This project uses [`pre-commit`](https://pre-commit.com/) to manage its [Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks). After installing `pre-commit` on your system, use the following to install the project's hooks.
+This project uses [`pre-commit`](https://pre-commit.com/) to manage its [Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks). After installing `pre-commit` on your system, use the following to install the project's hooks.
   - `pre-commit autoupdate`
   - `pre-commit install`
   - `pre-commit install --hook-type prepare-commit-msg`
