@@ -12,7 +12,7 @@ Because Eleventy is a major foundation of the toolkit, we recommend [Eleventy's 
 
 ## Who is the toolkit for?
 
-An understanding of modern browser-side technologies (HTML, CSS and Javascript) is a starting point for working with the Jamstack toolkit. It is also helpful to have experience in JavaScript development using [Node.js](https://nodejs.org/en/) and [NPM](https://www.npmjs.com/).
+An understanding of modern browser-side technologies (HTML, CSS and Javascript) is a starting point for working with the Jamstack toolkit. It is also helpful to have experience in JavaScript development using [Node.js](https://nodejs.org/en/) and [npm](https://www.npmjs.com/).
 
 ## Who uses the toolkit?
 
