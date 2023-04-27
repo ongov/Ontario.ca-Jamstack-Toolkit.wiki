@@ -1,5 +1,3 @@
-# About the toolkit
-
 The [Ontario.ca Jamstack Toolkit](https://github.com/ongov/Ontario.ca-Jamstack-Application-Toolkit) is a free and open source, pre-configured static site generator that enables OPS teams to build web applications for Ontario.ca.
 
 The toolkit provides a quick way to start building a statically-served web frontend that can be enriched by backend APIs.
