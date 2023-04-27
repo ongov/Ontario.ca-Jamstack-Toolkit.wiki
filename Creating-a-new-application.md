@@ -1,4 +1,4 @@
-The toolkit includes a command line tool to make it easier to start building a new application and perform other development-related functions.
+The toolkit includes a command line interface (CLI) tool to make it easier to start building a new application and perform other development-related functions.
 
 After installation, you can run the command `node jam-on.mjs new` from a terminal in the installation folder. This will:
 
