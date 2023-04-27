@@ -1,21 +1,34 @@
-This toolkit provides a straightforward and flexible starting point for building Jamstack applications meeting the requirements for integration with [Ontario.ca](https://ontario.ca). It focuses on providing a quick means to start building a statically-served web front end that can be enriched by back-end APIs.
+# About the toolkit
+
+The [Ontario.ca Jamstack Toolkit](https://github.com/ongov/Ontario.ca-Jamstack-Application-Toolkit) is a free and open source, pre-configured static site generator that enables OPS teams to build web applications for Ontario.ca.
+
+The toolkit provides a quick way to start building a statically-served web frontend that can be enriched by backend APIs.
 
 ## Technical foundations of the toolkit
 
-The toolkit is designed to integrate well with more complex client-side frameworks a delivery team may want to use, such as [Angular](https://angular.io/) or [React](https://reactjs.org/). We have therefore emphasized lightweight foundations and tried to avoid too many assumptions or framework dependencies. Specifically:
+The toolkit is lightweight and avoids making too many assumptions about the frontend libraries or frameworks you might want to use. Specifically, it uses:
 
-- We use the [Eleventy](https://www.11ty.dev/) static site generator for handling composition and build, and the [Nunjucks](https://www.11ty.dev/docs/languages/nunjucks/) templating language for building page templates, layouts and reusable components
-- We use the work of the [Ontario Design System](https://designsystem.ontario.ca/) to allow the quick construction of applications that match the [Ontario.ca](http://ontario.ca/) guidelines for look and feel, behaviour, and overall user experience
-- We use plain JavaScript or the lightweight [Alpine.js](https://alpinejs.dev/) framework for any JavaScript usage
+- the [Eleventy](https://www.11ty.dev/) static site generator for handling composition and build
+- the [Nunjucks](https://www.11ty.dev/docs/languages/nunjucks/) templating language for building page templates, layouts and reusable components
+- the [Ontario Design System](https://designsystem.ontario.ca/) to enable building applications that match the Ontario.ca guidelines for look and feel, behaviour, and overall user experience
 
-Because Eleventy is a major foundation of the toolkit, we recommend [Eleventy's documentation](https://www.11ty.dev/docs/) as a starting point for understanding its conventions, and more generally how static site generators are used to precompile user interfaces. The Ontario.ca Jamstack Application Toolkit follows Eleventy's default behaviour wherever possible.
+plain JavaScript or the lightweight [Alpine.js](https://alpinejs.dev/) framework for any JavaScript usage
 
-## Who is the toolkit for?
+Eleventy is a major foundation of the toolkit. We recommend [Eleventy's documentation](https://www.11ty.dev/docs/) as a starting point for learning about how it (and static site generators in general)  precompiles user interfaces.
 
-An understanding of modern browser-side technologies (HTML, CSS and Javascript) is a starting point for working with the Jamstack toolkit. It is also helpful to have experience in JavaScript development using [Node.js](https://nodejs.org/en/) and [npm](https://www.npmjs.com/).
+The Ontario.ca Jamstack Toolkit follows Eleventy's default behaviour wherever possible. It can also integrate with more complex client-side frameworks and libraries like [Angular](https://angular.io/) or [React](https://reactjs.org/).
+
+## Who can use the toolkit?
+
+Any developer with an understanding of modern browser-side technologies (HTML, CSS and JavaScript) can learn to use the Jamstack toolkit. It is also helpful to have experience using [Node.js](https://nodejs.org/en/) and [npm](https://www.npmjs.com/).
 
 ## Who uses the toolkit?
 
-The [Ontario Digital Service](https://www.ontario.ca/page/ontario-digital-service) actively uses the toolkit for our own application development for Ontario.ca. Deployed applications built with the toolkit include:
+The [Ontario Digital Service](https://www.ontario.ca/page/ontario-digital-service) (ODS) uses the toolkit for developing Ontario.ca applications, including:
+- [Public Sector Salary Disclosure](https://www.ontario.ca/public-sector-salary-disclosure/2021/all-sectors-and-seconded-employees/)
+- [COVID-19 booster dose eligibility checker](https://www.ontario.ca/vaccine-eligibility/)
+- [Check medication coverage](https://www.ontario.ca/check-medication-coverage/)
+- [Motor fuel prices](https://www.ontario.ca/motor-fuel-prices/)
 
-- [The 2021 Public Sector Salary Disclosure](https://www.ontario.ca/public-sector-salary-disclosure/2021/all-sectors-and-seconded-employees/)
+The ODS also supports other delivery teams in the Ontario government in using the toolkit for developing Ontario.ca applications, including:
+- [Calendar of international trade program and events](https://www.ontario.ca/international-trade-events-calendar/)
