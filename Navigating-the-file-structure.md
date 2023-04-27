@@ -1,4 +1,4 @@
-## core and app
+## `core` and `app`
 
 The toolkit divides resources into `core` and `app` directories and files.
 
