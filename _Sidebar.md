@@ -4,11 +4,11 @@
 
 [What is Jamstack?](What-is-Jamstack%3F)
 
-## Tutorial
+## Guides
 
 [Getting started with the Ontario.ca Jamstack Toolkit](Getting-started-with-the-Ontario.ca-Jamstack-Toolkit)
 
-## Usage guides
+## User manual
 
 ### Installation and starting a new application
 
