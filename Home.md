@@ -4,7 +4,6 @@
 
 - [About the toolkit](about-the-toolkit)
 - [What is Jamstack?](what-is-jamstack%3F)
-- [Release history](release-history)
 
 ## Guides
 
