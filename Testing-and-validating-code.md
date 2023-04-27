@@ -1,7 +1,7 @@
 ## Automated tests
 
 - `test/test.js` has some simple tests using Mocha to check the app is being built as expected
-- The tests can be run at any time with `npm test`
+- The tests can be run at any time with `npm run test`
 
 ## HTML validation
 
@@ -12,10 +12,10 @@
 
 ## Git Hooks
 
-This project uses [`pre-commit`](https://pre-commit.com/) to manage its [Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks). After installing `pre-commit` on your system, use the following to install the project's hooks.
-  - `pre-commit autoupdate`
-  - `pre-commit install`
-  - `pre-commit install --hook-type prepare-commit-msg`
+This project uses `pre-commit` to manage its [Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks). After installing `pre-commit` on your system, use the following to install the project's hooks.
+- `pre-commit autoupdate`
+- `pre-commit install`
+- `pre-commit install --hook-type prepare-commit-msg`
 
 ## Prettier
 
@@ -25,10 +25,9 @@ Prettier is an opinionated code formatter that ensures all outputted code confrm
 - Format files in a directory: `npx prettier --write src/_data/`
 - Format a specific file: `npx prettier --write src/_data/app/eleventyComputed.js`
 - Check that things are formatted without overwriting: `npx pretter --check .`
-
-- **Integrate with Visual Studio Code** by installing the extension `prettier-vscode`, "Prettier - Code Formatter"
+- Integrate with Visual Studio Code by installing [Prettier Formatter for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 - Ignore the next node in the abstract syntax tree from formatting
-  - JS - `// prettier-ignore` comment above
-  - NJK - `<!-- prettier ignore -->` or `<!-- prettier-ignore-attribute -->`
-  - NJK - `{{! prettier-ignore }}`
-  - CSS - `/* prettier-ignore */`
+	- JS - `// prettier-ignore` comment on the preceding line
+	- NJK - `<!-- prettier ignore -->` or `<!-- prettier-ignore-attribute -->`
+	- NJK - `{​​​​{​​​​! prettier-ignore }​​​​}​​​​`
+	- CSS - `/* prettier-ignore */`
