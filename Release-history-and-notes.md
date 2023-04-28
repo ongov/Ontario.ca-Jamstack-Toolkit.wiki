@@ -1,5 +1,72 @@
 ## 2.0.0 (2023-04-28)
 
+### Features
+
+* Ontario Design System upgraded to the latest release (1.2.1)
+* Eleventy has been upgraded to the latest major version (^2.0.0)
+* Favicons have been reimplemented using the guidelines of the Ontario Design System
+
+### Fixes
+
+* Fixed rendering bugs related to providing less than the full eight links for the the application header when customizing it using the application locale file
+
+### Removed
+
+* The `siteRoot` variable was removed from `src/_data/core/core-globals.js`, as it is unnecessary for the common deployment use case for Ontario.ca. If your downstream project makes use of this variable, you will need to replicate it in your application code.
+* `src/_data/globals.js` file was removed due to not fitting the `core`/`app` separation and causing confusion. If your downstream project made use of the `globals.designSystemRoot` and `globals.assetsRoot` variables or other variables in the `global` namespace, these are now available in the `templateGlobals` namespace set in `src/_includes/core/layout.njk`, for use by template includes.
+
+### Updating Your Project
+
+To update a project based on the Toolkit to the latest version using the CLI, use the following command in the root of your project: `node jam-on.mjs update r2.0.0`
+
+You will also need to do the following:
+* Delete `src/_data/globals.js` if it exists in your project
+* Replace any use of `globals` namespace values in your application templates with the new `templateGlobals` namespace
+* Run these commands to upgrade Eleventy in your project: `npm install --save-dev @11ty/eleventy@2 config-chain`
+
+#### Eleventy 2.0
+
+As part of this release, we have updated to Eleventy 2.0. There are [many upstream improvements](https://www.11ty.dev/blog/eleventy-v2/), faster builds being the most notable. To upgrade Eleventy in an existing Jamstack project, use the following command in the root of your project: `npm install --save-dev @11ty/eleventy@2 config-chain`.
+
+**Breaking changes from the release notes:**
+
+- Bump minimum Node version to Node 14+
+- Disable indented code blocks in Markdown by default
+- Both `.git` and nested `node_modules` folders are ignored by default (previously we ignored `node_modules/**`, now `**/node_modules/**`)
+- Dates will now be stripped from the parent directory for `page.fileSlug` when the file name is `index.*`. e.g. `YYYY-MM-DD-myslug/index.md` has a `page.fileSlug` of `myslug` when previously it was `YYYY-MM-DD-myslug`.
+- Dots in global data file names should be preserved in key name for data cascade
+- Removes deprecated in v1.0 (and undocumented) `renderData` feature (use Computed Data instead)
+- Removes pre-processing global JSON data files with a template language
+- Removes `--passthroughall` command line flag
+
+**Major dependency bumps:**
+
+- `liquidjs` from v9 to v10
+- `luxon` from v2 to v3
+- `markdown-it` from v12 to v13
+
+**Verifying Eleventy 2.0:**
+
+To the best of our knowledge, none of the breaking changes should affect current Jamstack Toolkit projects.  That said, the Eleventy team has helpfully [provided a tool](https://github.com/11ty/eleventy-upgrade-help) to identify issues related to this update. Using the helper tool is a multi step process:
+
+1. From the root of your project, install the helper: `npm install @11ty/eleventy-upgrade-help@2`. Note that we do not need to save the dependency -- we'll only be using it temporarily.
+2. Add the following code to the top of your `.app-eleventy.js`:
+
+```
+const UpgradeHelper = require("@11ty/eleventy-upgrade-help");
+```
+
+3. Inside the `appConfigFunc()` method, include the following call:
+
+```
+// If you have other `addPlugin` calls, it’s important that UpgradeHelper is added last.
+eleventyConfig.addPlugin(UpgradeHelper);
+```
+
+4. Now build your project. Any upgrade related issues will be identified on the console.
+5. If your build is clean, remove the code added in steps 2 and 3. You're done!
+
+
 ## 1.4.0 (2023-03-31)
 
 ### Features
