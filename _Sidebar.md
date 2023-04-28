@@ -4,6 +4,8 @@
 
 [What is Jamstack?](What-is-Jamstack%3F)
 
+[Release history and notes](Release-history-and-notes)
+
 ## Guides
 
 [Getting started with the Ontario.ca Jamstack Toolkit](Getting-started-with-the-Ontario.ca-Jamstack-Toolkit)
