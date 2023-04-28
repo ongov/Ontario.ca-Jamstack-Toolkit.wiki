@@ -22,6 +22,8 @@
 
 ### Working with the toolkit
 
+[Building templates](Building-templates)
+
 [Setting page headers and footers](Setting-page-headers-and-footers)
 
 [Providing content in different languages](Providing-content-in-different-languages)
