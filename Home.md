@@ -20,7 +20,7 @@
 
 ### Working with the toolkit
 
-- [Setting page headers and footers](setting-page-headers-footers)
+- [Setting page headers and footers](Setting-page-headers-and-footers)
 - [Providing content in different languages](providing-content-in-different-languages)
 - [Setting publication dates](setting-publication-dates)
 - [Adding custom tags](adding-custom-tags)
