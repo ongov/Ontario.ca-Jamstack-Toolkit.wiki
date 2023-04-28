@@ -16,7 +16,7 @@
 - [Installing the toolkit](installing-the-toolkit)
 - [Creating a new application](creating-a-new-application)
 - [Navigating the file structure](navigating-the-file-structure)
-- [Running the development server](Running-the-development.server)
+- [Running the development server](Running-the-development-server)
 
 ### Working with the toolkit
 
