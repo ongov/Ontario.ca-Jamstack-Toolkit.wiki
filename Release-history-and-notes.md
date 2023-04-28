@@ -66,7 +66,6 @@ eleventyConfig.addPlugin(UpgradeHelper);
 4. Now build your project. Any upgrade related issues will be identified on the console.
 5. If your build is clean, remove the code added in steps 2 and 3. You're done!
 
-
 ## 1.4.0 (2023-03-31)
 
 ### Features
