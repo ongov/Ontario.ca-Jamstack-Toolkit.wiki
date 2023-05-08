@@ -1,4 +1,5 @@
 # Jamstack Toolkit Documentation
+Si vous avez besoin de documentation ou de soutien pour les développeurs, veuillez envoyer un courriel à [service.integration@ontario.ca](mailto:service.integration@ontario.ca).
 
 [About the toolkit](About-the-toolkit)
 
