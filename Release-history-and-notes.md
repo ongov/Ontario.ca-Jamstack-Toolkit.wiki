@@ -1,3 +1,21 @@
+## 2.1.0 (2023-05-12)
+
+### Features
+
+* A set of [macros](https://mozilla.github.io/nunjucks/templating.html#macro) for the [Ontario Design System](https://designsystem.ontario.ca/) form components is now available. See the following new files for examples of usage:
+  * `src/example-pages/forms.njk` (English language usage)
+  * `src/pages-dexemple/formulaire.njk` (French language usage)
+  * files in `src/_includes/core/atoms/ontario-design-system` (source files for macros)
+
+### Fixes
+
+* Fixed a bug related to links in the application header
+* Application header: application title can now include a link
+
+### Updating Your Project
+
+To update a project based on the Toolkit to the latest version using the CLI, use the following command in the root of your project: `node jam-on.mjs update r2.1.0`
+
 ## 2.0.0 (2023-04-28)
 
 ### Features
