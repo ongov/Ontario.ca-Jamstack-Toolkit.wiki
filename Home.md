@@ -37,6 +37,8 @@ Si vous avez besoin de documentation ou de soutien pour les développeurs, veuil
 
 [Testing and validating code](Testing-and-validating-code)
 
-[Updating your application with a new version of the toolkit](https://github.com/ongov/Ontario.ca-Jamstack-Application-Toolkit/wiki/Updating-your-application-with-a-new-version-of-the-toolkit)
+### Publishing and maintaining your app
 
 [Preparing for deployment to Ontario.ca](Preparing-for-deployment-to-Ontario.ca)
+
+[Updating your application with a new version of the toolkit](https://github.com/ongov/Ontario.ca-Jamstack-Application-Toolkit/wiki/Updating-your-application-with-a-new-version-of-the-toolkit)
