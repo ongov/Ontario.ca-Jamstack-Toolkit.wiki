@@ -1,3 +1,14 @@
+## 2.1.1 (2023-05-26)
+
+### Fixes
+
+* Fixed a bug related to creating a new project with the `jam-on.mjs new` command that was causing premature quitting
+* Removed code introduced in `2.1.0` related to macros for the [Ontario Design System](https://designsystem.ontario.ca/), as review and feedback indicated it wasn't functionally complete enough to justify release at this time
+
+### Updating Your Project
+
+To update a project based on the Toolkit to the latest version using the CLI, use the following command in the root of your project: `node jam-on.mjs update r2.1.1`
+
 ## 2.1.0 (2023-05-12)
 
 ### Features
