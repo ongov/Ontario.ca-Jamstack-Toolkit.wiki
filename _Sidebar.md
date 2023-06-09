@@ -34,6 +34,8 @@
 
 [Adding custom tags](Adding-custom-tags)
 
+[Generating a sitemap](Generating-a-sitemap)
+
 [Testing and validating code](Testing-and-validating-code)
 
 ### Publishing and maintaining your app
