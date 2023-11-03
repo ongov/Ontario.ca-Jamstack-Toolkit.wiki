@@ -27,7 +27,9 @@ Si vous avez besoin de documentation ou de soutien pour les développeurs, veuil
 
 [Building templates](Building-templates)
 
-[Setting page headers and footers](Setting-page-headers-and-footers)
+[Setting the header style](Setting-the-header-style)
+
+[Setting the footer style](Setting-the-footer-style)
 
 [Providing content in different languages](Providing-content-in-different-languages)
 
